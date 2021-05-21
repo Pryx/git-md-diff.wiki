@@ -5,3 +5,7 @@ Here will be documents that are important for understanding the architecture, fe
 ## User stories
 
 [User definitions](User-definition)
+
+[Architecture](Architecture)
+
+[Deployment](Deployment)
